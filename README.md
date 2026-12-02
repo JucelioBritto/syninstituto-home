@@ -1,2 +1,2 @@
 # syninstituto-home
-Home page
+Portal Home Institucional e Menu Vivo do Ecossistema Syn Instituto
